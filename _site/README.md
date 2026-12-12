@@ -1,14 +1,18 @@
-# Natalie — Jekyll / GitHub Pages site
+# Natalie Ann Ling 凌敏 — Jekyll website
 
-A responsive one-page portfolio starter for `@natalie.the.emcee`.
+A responsive, GitHub Pages-ready website using the visual identity of Natalie's business card: navy blue, white, elegant serif typography, clean sans-serif details, and the original blue floral border motif.
 
-## Before publishing
-1. Open `index.html` and replace the sample biography with Natalie's approved bio.
-2. Edit the service descriptions so they accurately describe what Natalie offers.
-3. Replace the three gallery placeholders with approved event photos.
-4. Add confirmed booking contact details if desired. The current contact buttons link to Instagram.
+## Publish to natalieannling.com
+
+1. Upload the contents of this folder to the **root** of the GitHub repository connected to `natalieannling.com`.
+2. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
+3. Confirm the custom domain is `natalieannling.com` and that HTTPS is enabled once DNS verification is complete.
+4. The included workflow in `.github/workflows/pages.yml` builds and deploys on each push to `main`.
+
+The included `_config.yml` is already configured for the custom domain (`url: https://natalieannling.com`, `baseurl: ""`). The root `CNAME` file is included.
 
 ## Preview locally
+
 Install Ruby and Bundler, then run:
 
 ```sh
@@ -16,21 +20,14 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Open the local address printed by Jekyll (usually `http://127.0.0.1:4000`).
+Open `http://127.0.0.1:4000`.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `YOUR-USERNAME.github.io` for a user site, or use any repository name for a project site.
-2. Upload the contents of this folder to the repository's root.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to finish building and open the published URL.
+## Edit the site
 
-For a project site, set `baseurl: "/REPOSITORY-NAME"` in `_config.yml`. For a user site, leave `baseurl` blank.
+- `index.html`: page content, event categories, languages, and contact information.
+- `_layouts/default.html`: header, navigation, metadata, footer, and font loading.
+- `assets/css/style.css`: colors, typography, spacing, responsive layout.
+- `assets/images/floral-border.jpg`: floral motif cropped from the supplied business card.
+- `assets/images/contact-qr.jpg`: QR image cropped from the supplied contact card, included as an optional asset (not currently displayed).
 
-## Customization
-- Main page content: `index.html`
-- Global layout and navigation: `_layouts/default.html`
-- Colors, typography, responsive styling: `assets/css/style.css`
-- Site title and description: `_config.yml`
-
-The design uses Google Fonts (DM Sans and Playfair Display). If you prefer no external font requests, remove the Google Fonts link from `_layouts/default.html` and use the fallback fonts in the stylesheet.
+The contact details and language/event categories are transcribed from the supplied business card. The biography is introductory website copy and should be reviewed/approved by Natalie before publication. The Google Fonts link requires an internet connection; Georgia and Arial fallbacks are provided.
