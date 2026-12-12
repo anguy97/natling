@@ -8,25 +8,37 @@
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/language.js' | relative_url }}"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="{{ '/' | relative_url }}#home" aria-label="Natalie Ann Ling home">
       <span class="brand__name">Natalie Ann Ling <span lang="zh-Hant">凌敏</span></span>
-      <span class="brand__tagline">MULTILINGUAL EVENTS HOST</span>
+      <span class="brand__tagline" data-i18n="tagline">MULTILINGUAL EVENTS HOST</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}#home">Home</a><a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#services">Services</a><a href="{{ '/' | relative_url }}#languages">Languages</a><a href="{{ '/' | relative_url }}#contact">Contact</a>
-    </nav>
+    <div class="header-tools">
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#home" data-i18n="nav_home">Home</a>
+        <a href="{{ '/' | relative_url }}#about" data-i18n="nav_about">About</a>
+        <a href="{{ '/' | relative_url }}#services" data-i18n="nav_services">Events</a>
+        <a href="{{ '/' | relative_url }}#languages" data-i18n="nav_languages">Languages</a>
+        <a href="{{ '/' | relative_url }}#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="language-toggle" role="group" aria-label="Choose website language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="zh-Hans" aria-pressed="false">简体</button>
+        <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體</button>
+      </div>
+    </div>
   </header>
   <div class="floral-rule" aria-hidden="true"></div>
   <main>{{ content }}</main>
   <footer class="site-footer">
-    <div class="footer-brand">Natalie Ann Ling <span lang="zh-Hant">凌敏</span><small>MULTILINGUAL EVENTS HOST</small></div>
+    <div class="footer-brand">Natalie Ann Ling <span lang="zh-Hant">凌敏</span><small data-i18n="tagline">MULTILINGUAL EVENTS HOST</small></div>
     <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
-    <p>© {{ site.time | date: "%Y" }} Natalie Ann Ling. All rights reserved.</p>
+    <p data-i18n="footer_copyright">© {{ site.time | date: "%Y" }} Natalie Ann Ling. All rights reserved.</p>
   </footer>
   <div class="floral-rule floral-rule--bottom" aria-hidden="true"></div>
 </body>

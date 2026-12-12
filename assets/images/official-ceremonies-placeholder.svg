@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Official Ceremonies image placeholder">
+<defs>
+  <pattern id="floral" width="84" height="84" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#10284f" stroke-width="1.2" opacity=".22" transform="translate(42 42)">
+      <circle r="7"/><ellipse rx="8" ry="19" transform="rotate(0) translate(0 -16)"/>
+      <ellipse rx="8" ry="19" transform="rotate(60) translate(0 -16)"/>
+      <ellipse rx="8" ry="19" transform="rotate(120) translate(0 -16)"/>
+      <path d="M0 8 Q-10 28 -22 28 M0 8 Q10 28 22 28"/>
+    </g>
+  </pattern>
+</defs>
+<rect width="900" height="650" fill="#f7f8fa"/>
+<rect width="900" height="650" fill="url(#floral)" opacity=".52"/>
+<rect x="28" y="28" width="844" height="594" fill="none" stroke="#10284f" stroke-width="2"/>
+<rect x="39" y="39" width="822" height="572" fill="none" stroke="#10284f" stroke-width=".8" opacity=".65"/>
+<g transform="translate(450 260)"><path d="M-36 28 H36 M-28 28 V-18 H28 V28 M-36 -18 L0 -38 L36 -18 M-14 -18 V28 M14 -18 V28" fill="none" stroke="#10284f" stroke-width="2"/><circle cx="0" cy="-3" r="8" fill="none" stroke="#10284f" stroke-width="2"/></g>
+<g fill="#10284f" text-anchor="middle">
+  <text x="450" y="405" font-family="Georgia,serif" font-size="43">Official Ceremonies</text>
+  <text x="450" y="450" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">FORMAL OCCASIONS</text>
+  <text x="450" y="535" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" opacity=".7">PHOTO PLACEHOLDER · REPLACE WITH YOUR IMAGE</text>
+</g>
+<path d="M390 485 H510" stroke="#10284f" stroke-width="1"/>
+<text x="450" y="503" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#10284f">❧</text>
+</svg>

@@ -8,66 +8,83 @@
   <title>Natalie Ann Ling 凌敏 | Multilingual Events Host</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script defer src="/assets/js/language.js"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/#home" aria-label="Natalie Ann Ling home">
       <span class="brand__name">Natalie Ann Ling <span lang="zh-Hant">凌敏</span></span>
-      <span class="brand__tagline">MULTILINGUAL EVENTS HOST</span>
+      <span class="brand__tagline" data-i18n="tagline">MULTILINGUAL EVENTS HOST</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="/#home">Home</a><a href="/#about">About</a><a href="/#services">Services</a><a href="/#languages">Languages</a><a href="/#contact">Contact</a>
-    </nav>
+    <div class="header-tools">
+      <nav aria-label="Main navigation">
+        <a href="/#home" data-i18n="nav_home">Home</a>
+        <a href="/#about" data-i18n="nav_about">About</a>
+        <a href="/#services" data-i18n="nav_services">Events</a>
+        <a href="/#languages" data-i18n="nav_languages">Languages</a>
+        <a href="/#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="language-toggle" role="group" aria-label="Choose website language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="zh-Hans" aria-pressed="false">简体</button>
+        <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體</button>
+      </div>
+    </div>
   </header>
   <div class="floral-rule" aria-hidden="true"></div>
   <main><section class="hero" id="home">
   <div class="hero__content">
-    <p class="eyebrow">A WARM WELCOME. A BEAUTIFULLY HOSTED EVENT.</p>
+    <p class="eyebrow" data-i18n="hero_eyebrow">A WARM WELCOME. A BEAUTIFULLY HOSTED EVENT.</p>
     <h1>Natalie Ann Ling <span lang="zh-Hant">凌敏</span></h1>
-    <p class="hero__subtitle">MULTILINGUAL EVENTS HOST</p>
-    <div class="flourish" aria-hidden="true"><span></span>❧<span></span></div>
-    <p class="hero__events">WEDDINGS <b>•</b> TINGHUNS <b>•</b> BIRTHDAYS <b>•</b> CULTURAL FESTIVALS<br class="desktop-break"> OFFICIAL CEREMONIES <b>•</b> CORPORATE</p>
-    <a class="button" href="#contact">LET’S MAKE YOUR EVENT UNFORGETTABLE <span>↗</span></a>
+    <p class="hero__subtitle" data-i18n="tagline">MULTILINGUAL EVENTS HOST</p>
+    <div class="flourish" aria-hidden="true"><span></span><span></span></div>
+    <p class="hero__events" data-i18n="hero_events">WEDDINGS <b>•</b> TINGHUNS <b>•</b> BIRTHDAYS <b>•</b> CULTURAL FESTIVALS<br class="desktop-break"> OFFICIAL CEREMONIES <b>•</b> CORPORATE</p>
+    <a class="button" href="#contact"><span data-i18n="hero_button">LET’S MAKE YOUR EVENT UNFORGETTABLE</span> <span>↗</span></a>
   </div>
-  <div class="hero__side-note">ENGLISH · MANDARIN · HOKKIEN · CEBUANO · FILIPINO</div>
+  <div class="hero__portrait">
+    <img src="/assets/images/main-portrait-placeholder.svg" alt="Placeholder for a portrait of Natalie hosting an event" data-i18n-alt="main_image_alt">
+    <span data-i18n="main_image_note">REPLACE WITH NATALIE’S PHOTO</span>
+  </div>
+  <div class="hero__side-note" data-i18n="hero_languages">ENGLISH · MANDARIN · HOKKIEN · CEBUANO · FILIPINO</div>
 </section>
 
 <section class="about section" id="about">
-  <div class="section-label">01 <span>ABOUT NATALIE</span></div>
+  <div class="section-label">01 <span data-i18n="section_about">ABOUT NATALIE</span></div>
   <div class="about__grid">
     <div>
-      <p class="eyebrow">MEET YOUR HOST</p>
-      <h2>Every gathering<br>deserves a <em>graceful voice.</em></h2>
+      <p class="eyebrow" data-i18n="about_eyebrow">MEET YOUR HOST</p>
+      <h2 data-i18n="about_heading">Every gathering<br>deserves a <em>graceful voice.</em></h2>
     </div>
     <div class="about__copy">
-      <p>Natalie Ann Ling 凌敏 is a multilingual events host who brings people together through thoughtful words, warm presence, and a natural feel for the room.</p>
-      <p>Whether celebrating a family milestone or guiding a formal programme, she helps every occasion feel welcoming, polished, and memorable.</p>
+      <p data-i18n="about_p1">Natalie Ann Ling 凌敏 is a multilingual events host who brings people together through thoughtful words, warm presence, and a natural feel for the room.</p>
+      <p data-i18n="about_p2">Whether celebrating a family milestone or guiding a formal programme, she helps every occasion feel welcoming, polished, and memorable.</p>
     </div>
   </div>
 </section>
 
 <section class="services section" id="services">
-  <div class="section-label">02 <span>EVENTS & OCCASIONS</span></div>
+  <div class="section-label">02 <span data-i18n="section_events">EVENTS & OCCASIONS</span></div>
   <div class="section-heading">
-    <p class="eyebrow">A HOST FOR EVERY MOMENT</p>
-    <h2>Meaningful moments,<br><em>beautifully brought together.</em></h2>
+    <p class="eyebrow" data-i18n="events_eyebrow">A HOST FOR EVERY MOMENT</p>
+    <h2 data-i18n="events_heading">Meaningful moments,<br><em>beautifully brought together.</em></h2>
   </div>
   <div class="event-grid">
-    <article><span class="event-number">01</span><h3>Weddings</h3><p>Guiding your celebration with warmth, poise, and a personal touch.</p></article>
-    <article><span class="event-number">02</span><h3>Tinghuns</h3><p>Honouring family, tradition, and the joy of two lives coming together.</p></article>
-    <article><span class="event-number">03</span><h3>Birthdays</h3><p>Making milestones feel lively, heartfelt, and full of personality.</p></article>
-    <article><span class="event-number">04</span><h3>Cultural Festivals</h3><p>Celebrating community and culture with an engaging stage presence.</p></article>
-    <article><span class="event-number">05</span><h3>Official Ceremonies</h3><p>Confident, considered hosting for formal programmes and special occasions.</p></article>
-    <article><span class="event-number">06</span><h3>Corporate Events</h3><p>Keeping audiences connected and programmes flowing smoothly.</p></article>
+    <article><img src="/assets/images/weddings-placeholder.svg" alt="Wedding event photo placeholder" data-i18n-alt="alt_wedding"><div class="event-card__body"><span class="event-number">01</span><h3 data-i18n="event_wedding">Weddings</h3><p data-i18n="event_wedding_desc">Guiding your celebration with warmth, poise, and a personal touch.</p></div></article>
+    <article><img src="/assets/images/tinghuns-placeholder.svg" alt="Tinghun event photo placeholder" data-i18n-alt="alt_tinghun"><div class="event-card__body"><span class="event-number">02</span><h3 data-i18n="event_tinghun">Tinghuns</h3><p data-i18n="event_tinghun_desc">Honouring family, tradition, and the joy of two lives coming together.</p></div></article>
+    <article><img src="/assets/images/birthdays-placeholder.svg" alt="Birthday event photo placeholder" data-i18n-alt="alt_birthday"><div class="event-card__body"><span class="event-number">03</span><h3 data-i18n="event_birthday">Birthdays</h3><p data-i18n="event_birthday_desc">Making milestones feel lively, heartfelt, and full of personality.</p></div></article>
+    <article><img src="/assets/images/cultural-festivals-placeholder.svg" alt="Cultural festival event photo placeholder" data-i18n-alt="alt_festival"><div class="event-card__body"><span class="event-number">04</span><h3 data-i18n="event_festival">Cultural Festivals</h3><p data-i18n="event_festival_desc">Celebrating community and culture with an engaging stage presence.</p></div></article>
+    <article><img src="/assets/images/official-ceremonies-placeholder.svg" alt="Official ceremony event photo placeholder" data-i18n-alt="alt_ceremony"><div class="event-card__body"><span class="event-number">05</span><h3 data-i18n="event_ceremony">Official Ceremonies</h3><p data-i18n="event_ceremony_desc">Confident, considered hosting for formal programmes and special occasions.</p></div></article>
+    <article><img src="/assets/images/corporate-events-placeholder.svg" alt="Corporate event photo placeholder" data-i18n-alt="alt_corporate"><div class="event-card__body"><span class="event-number">06</span><h3 data-i18n="event_corporate">Corporate Events</h3><p data-i18n="event_corporate_desc">Keeping audiences connected and programmes flowing smoothly.</p></div></article>
   </div>
+  <p class="placeholder-note" data-i18n="placeholder_note">The illustrated images are temporary placeholders. Replace them with photographs from each event category when ready.</p>
 </section>
 
 <section class="languages section" id="languages">
-  <div class="section-label">03 <span>LANGUAGES</span></div>
+  <div class="section-label">03 <span data-i18n="section_languages">LANGUAGES</span></div>
   <div class="languages__inner">
-    <div><p class="eyebrow">BRINGING PEOPLE CLOSER</p><h2>Many languages.<br><em>One shared celebration.</em></h2></div>
+    <div><p class="eyebrow" data-i18n="languages_eyebrow">BRINGING PEOPLE CLOSER</p><h2 data-i18n="languages_heading">Many languages.<br><em>One shared celebration.</em></h2></div>
     <ul class="language-list">
       <li>English</li><li>Mandarin</li><li>Hokkien</li><li>Cebuano</li><li>Filipino</li>
     </ul>
@@ -75,22 +92,22 @@
 </section>
 
 <section class="contact section" id="contact">
-  <div class="section-label">04 <span>GET IN TOUCH</span></div>
+  <div class="section-label">04 <span data-i18n="section_contact">GET IN TOUCH</span></div>
   <div class="contact__grid">
-    <div class="contact__intro"><p class="eyebrow">LET’S MAKE IT MEMORABLE</p><h2>Your occasion.<br><em>My pleasure to host.</em></h2><p>Tell Natalie a little about your event and let’s start planning.</p></div>
+    <div class="contact__intro"><p class="eyebrow" data-i18n="contact_eyebrow">LET’S MAKE IT MEMORABLE</p><h2 data-i18n="contact_heading">Your occasion.<br><em>My pleasure to host.</em></h2><p data-i18n="contact_intro">Tell Natalie a little about your event and let’s start planning.</p></div>
     <div class="contact__details">
-      <a href="mailto:lingnatalieann@gmail.com"><span class="contact-icon">✉</span><span><small>EMAIL</small>lingnatalieann@gmail.com</span></a>
-      <a href="tel:+639763385124"><span class="contact-icon">☎</span><span><small>PHONE</small>+63 976 338 5124</span></a>
-      <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener"><span class="contact-icon">◎</span><span><small>INSTAGRAM</small>@natalie.the.emcee</span></a>
-      <div class="contact-social"><small>FACEBOOK</small><span>Natalie Ann Ling</span></div>
+      <a href="mailto:lingnatalieann@gmail.com"><span class="contact-icon">✉</span><span><small data-i18n="email_label">EMAIL</small>lingnatalieann@gmail.com</span></a>
+      <a href="tel:+639763385124"><span class="contact-icon">☎</span><span><small data-i18n="phone_label">PHONE</small>+63 976 338 5124</span></a>
+      <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener"><span class="contact-icon">◎</span><span><small data-i18n="instagram_label">INSTAGRAM</small>@natalie.the.emcee</span></a>
+      <div class="contact-social"><small data-i18n="facebook_label">FACEBOOK</small><span>Natalie Ann Ling</span></div>
     </div>
   </div>
 </section>
 </main>
   <footer class="site-footer">
-    <div class="footer-brand">Natalie Ann Ling <span lang="zh-Hant">凌敏</span><small>MULTILINGUAL EVENTS HOST</small></div>
+    <div class="footer-brand">Natalie Ann Ling <span lang="zh-Hant">凌敏</span><small data-i18n="tagline">MULTILINGUAL EVENTS HOST</small></div>
     <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
-    <p>© 2026 Natalie Ann Ling. All rights reserved.</p>
+    <p data-i18n="footer_copyright">© 2026 Natalie Ann Ling. All rights reserved.</p>
   </footer>
   <div class="floral-rule floral-rule--bottom" aria-hidden="true"></div>
 </body>

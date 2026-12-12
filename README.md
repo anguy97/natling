@@ -31,3 +31,27 @@ Open `http://127.0.0.1:4000`.
 - `assets/images/contact-qr.jpg`: QR image cropped from the supplied contact card, included as an optional asset (not currently displayed).
 
 The contact details and language/event categories are transcribed from the supplied business card. The biography is introductory website copy and should be reviewed/approved by Natalie before publication. The Google Fonts link requires an internet connection; Georgia and Arial fallbacks are provided.
+
+
+## Image placeholders
+The homepage includes a main portrait placeholder and six illustrated event placeholders:
+- `assets/images/main-portrait-placeholder.svg`
+- `assets/images/weddings-placeholder.svg`
+- `assets/images/tinghuns-placeholder.svg`
+- `assets/images/birthdays-placeholder.svg`
+- `assets/images/cultural-festivals-placeholder.svg`
+- `assets/images/official-ceremonies-placeholder.svg`
+- `assets/images/corporate-events-placeholder.svg`
+
+To replace one, upload the real photo into `assets/images/` and change the corresponding `src` in `index.html`. Keep the `relative_url` Liquid filter so the images work on the custom domain.
+
+
+## Website language toggle
+The header now includes three language choices:
+- **EN** — English (default)
+- **简体** — Simplified Chinese
+- **繁體** — Traditional Chinese
+
+The selected language is remembered in the visitor's browser, so it remains selected when they return. No Jekyll plugin or separate page build is required. The translation strings and switching logic are in `assets/js/language.js`; the selector and language-aware font rules are in `_layouts/default.html` and `assets/css/style.css`.
+
+To change a translation, edit the matching key in the `translations` object in `assets/js/language.js`. The Chinese font families are loaded from Google Fonts, with system font fallbacks.
