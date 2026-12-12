@@ -4,28 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ site.description | escape }}">
+  <meta name="theme-color" content="#10284f">
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="{{ '/' | relative_url }}">N<span>.</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}#home" aria-label="Natalie Ann Ling home">
+      <span class="brand__name">Natalie Ann Ling <span lang="zh-Hant">凌敏</span></span>
+      <span class="brand__tagline">MULTILINGUAL EVENTS HOST</span>
+    </a>
     <nav aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}#about">About</a>
-      <a href="{{ '/' | relative_url }}#services">What I do</a>
-      <a href="{{ '/' | relative_url }}#moments">Moments</a>
+      <a href="{{ '/' | relative_url }}#home">Home</a><a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#services">Services</a><a href="{{ '/' | relative_url }}#languages">Languages</a><a href="{{ '/' | relative_url }}#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="{{ '/' | relative_url }}#booking">LET’S CONNECT <span>↗</span></a>
   </header>
+  <div class="floral-rule" aria-hidden="true"></div>
   <main>{{ content }}</main>
   <footer class="site-footer">
-    <a class="wordmark wordmark--footer" href="{{ '/' | relative_url }}">N<span>.</span></a>
-    <p>Made for moments that matter.</p>
-    <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener">@natalie.the.emcee ↗</a>
-    <small>© {{ site.time | date: "%Y" }} Natalie. All rights reserved.</small>
+    <div class="footer-brand">Natalie Ann Ling <span lang="zh-Hant">凌敏</span><small>MULTILINGUAL EVENTS HOST</small></div>
+    <a href="https://www.instagram.com/natalie.the.emcee/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+    <p>© {{ site.time | date: "%Y" }} Natalie Ann Ling. All rights reserved.</p>
   </footer>
+  <div class="floral-rule floral-rule--bottom" aria-hidden="true"></div>
 </body>
 </html>

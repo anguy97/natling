@@ -1,10 +1,6 @@
-
-title: "Natalie | Emcee"
-description: "Live event hosting, thoughtful moments, and unforgettable energy."
-
-url: "https://anguy97.github.io"
-baseurl: "/natling"
-
+title: "Natalie Ann Ling 凌敏 | Multilingual Events Host"
+description: "Natalie Ann Ling is a multilingual events host for weddings, tinghuns, birthdays, cultural festivals, official ceremonies, and corporate events."
+url: "https://natalieannling.com"
+baseurl: ""
 markdown: kramdown
 permalink: pretty
-plugins: []
